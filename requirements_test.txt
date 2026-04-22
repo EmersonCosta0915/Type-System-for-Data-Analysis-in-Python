@@ -2,7 +2,7 @@ matplotlib
 imagehash
 Pillow
 shapely
-mypy>=0.800
+mypy>=1.19.1
 black>=19.10b0
 isort>=5.0.9
 big_o>=0.10.1
