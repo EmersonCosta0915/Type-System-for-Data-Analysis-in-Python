@@ -13,7 +13,7 @@ check-manifest>=0.41
 pandas
 pre-commit
 pytest-spark>=0.6.0
-pyarrow>=1.0.1
+pyarrow>=21.0.0
 numba
 pyspark
 
